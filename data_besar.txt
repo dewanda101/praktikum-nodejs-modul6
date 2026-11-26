@@ -1,0 +1,4 @@
+Ini adalah contoh file besar untuk praktikum Node.js.
+Data ini dibaca sedikit demi sedikit menggunakan stream.
+StringDecoder membantu agar karakter tidak rusak saat chunk dibaca.
+Ulangi teks ini beberapa kali agar isi file lebih panjang.
